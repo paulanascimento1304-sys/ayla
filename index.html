@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site</title>
+    <style>
+        body {
+            background-color: #ffe6f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .nome {
+            font-size: 36px;
+            font-weight: bold;
+            color: #c0006a;
+            text-shadow: 0 0 10px pink;
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+        }
+
+        .coracao {
+            position: relative;
+            width: 500px;
+            height: 500px;
+        }
+
+        .coracao img {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 0 10px pink;
+        }
+
+        .coracao img:nth-child(1)  { top: 100px; left: 0px; }
+        .coracao img:nth-child(2)  { top: 20px;  left: 80px; }
+        .coracao img:nth-child(3)  { top: 0px;   left: 190px; }
+        .coracao img:nth-child(4)  { top: 20px;  left: 300px; }
+        .coracao img:nth-child(5)  { top: 100px; left: 380px; }
+        .coracao img:nth-child(6)  { top: 200px; left: 340px; }
+        .coracao img:nth-child(7)  { top: 290px; left: 260px; }
+        .coracao img:nth-child(8)  { top: 350px; left: 190px; }
+        .coracao img:nth-child(9)  { top: 290px; left: 110px; }
+        .coracao img:nth-child(10) { top: 200px; left: 50px; }
+
+        .te-amo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 40px;
+            font-weight: bold;
+            color: #c0006a;
+            text-shadow: 0 0 15px white;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nome">Ayla Isabela</div>
+
+    <div class="coracao">
+        <img src="foto (1).jpeg">
+        <img src="foto (2).jpeg">
+        <img src="foto (3).jpeg">
+        <img src="foto (4).jpeg">
+        <img src="foto (5).jpeg">
+        <img src="foto (6).jpeg">
+        <img src="foto (7).jpeg">
+        <img src="foto (8).jpeg">
+        <img src="foto (9).jpeg">
+        <img src="foto (10).jpeg">
+        <div class="te-amo">TE AMO ❤️</div>
+    </div>
+
+    <audio src="musica.mp3" autoplay loop></audio>
+
+</body>
+</html>
